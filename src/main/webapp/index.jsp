@@ -12,11 +12,9 @@
     <style>
         body { background: #f4f6fb; color: #1e293b; font-family: 'Segoe UI', sans-serif; }
 
-        /* ── Navbar ── */
         .navbar { background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 100%); }
         .navbar-brand { font-weight: 800; font-size: 1.2rem; letter-spacing: .5px; }
 
-        /* ── Stat cards ── */
         .stat-card {
             border-radius: 16px;
             padding: 1.2rem 1.5rem;
@@ -30,7 +28,6 @@
         .stat-card.sc-indigo { background: linear-gradient(135deg, #7c3aed, #6d28d9); }
         .stat-card.sc-teal   { background: linear-gradient(135deg, #0891b2, #0e7490); }
 
-        /* ── Cards ── */
         .card { border: none; border-radius: 16px; box-shadow: 0 2px 16px rgba(0,0,0,.07); }
         .card-header {
             border-radius: 16px 16px 0 0 !important;
@@ -39,7 +36,6 @@
             padding: .85rem 1.25rem;
         }
 
-        /* ── Table ── */
         .table thead th {
             font-size: .75rem; text-transform: uppercase;
             letter-spacing: .6px; background: #f1f5f9;
@@ -47,13 +43,11 @@
         }
         .table-hover tbody tr:hover { background: #f8faff; }
 
-        /* ── Grade badges ── */
         .grade-A { background: #dcfce7; color: #166534; font-weight: 700; }
         .grade-B { background: #dbeafe; color: #1e40af; font-weight: 700; }
         .grade-D { background: #fef9c3; color: #854d0e; font-weight: 700; }
         .grade-F { background: #fee2e2; color: #991b1b; font-weight: 700; }
 
-        /* ── Navbar action buttons ── */
         .btn-nav-student { background:#fff; color:#2563eb; border:2px solid #2563eb; font-weight:600; }
         .btn-nav-student:hover { background:#2563eb; color:#fff; }
         .btn-nav-subject { background:#fff; color:#7c3aed; border:2px solid #7c3aed; font-weight:600; }
@@ -62,12 +56,10 @@
         .btn-nav-score:hover   { background:#0891b2; color:#fff; }
         .btn-action { min-width: 130px; transition: all .2s; }
 
-        /* ── Modal headers ── */
         .mh-student { background: linear-gradient(135deg,#2563eb,#1d4ed8); color:#fff; }
         .mh-subject { background: linear-gradient(135deg,#7c3aed,#6d28d9); color:#fff; }
         .mh-score   { background: linear-gradient(135deg,#0891b2,#0e7490); color:#fff; }
 
-        /* ── Misc ── */
         .badge-credit { background:#e2e8f0; color:#475569; font-weight:600; }
         .badge-records { background:#1d4ed8; }
         footer { color: #94a3b8; }
@@ -75,7 +67,6 @@
 </head>
 <body>
 
-<%-- ══════ NAVBAR ══════ --%>
 <nav class="navbar navbar-expand-lg navbar-dark shadow">
     <div class="container-fluid px-4">
         <span class="navbar-brand">
@@ -98,10 +89,8 @@
     </div>
 </nav>
 
-<%-- ══════ MAIN ══════ --%>
 <div class="container-fluid px-4 py-4">
 
-    <%-- Flash alerts --%>
     <c:if test="${not empty success}">
         <div class="alert alert-success alert-dismissible fade show shadow-sm rounded-3">
             <i class="bi bi-check-circle-fill me-2"></i>${success}
@@ -115,7 +104,6 @@
         </div>
     </c:if>
 
-    <%-- Stat cards --%>
     <div class="row g-3 mb-4">
         <div class="col-6 col-md-4">
             <div class="stat-card sc-blue">
@@ -146,7 +134,6 @@
         </div>
     </div>
 
-    <%-- Score Board --%>
     <div class="card">
         <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
             <h5 class="mb-0 text-primary fw-bold">
@@ -214,9 +201,8 @@
         </div>
     </div>
 
-</div><%-- /container --%>
+</div>
 
-<%-- ══════ MODAL: ADD STUDENT ══════ --%>
 <div class="modal fade" id="modalStudent" tabindex="-1">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content rounded-4 overflow-hidden">
@@ -250,7 +236,6 @@
     </div>
 </div>
 
-<%-- ══════ MODAL: ADD SUBJECT ══════ --%>
 <div class="modal fade" id="modalSubject" tabindex="-1">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content rounded-4 overflow-hidden">
@@ -284,7 +269,6 @@
     </div>
 </div>
 
-<%-- ══════ MODAL: ADD SCORE ══════ --%>
 <div class="modal fade" id="modalScore" tabindex="-1">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content rounded-4 overflow-hidden">
@@ -347,4 +331,5 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
+
 
